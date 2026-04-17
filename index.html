@@ -1,14 +1,86 @@
-
 <!DOCTYPE html>
 <html>
-  <head>
-    <meta charset="utf-8">
-    <title>Change Calculator</title>
-  </head>
-  <body>
-    <!-- Write your markup here -->
+<head>
+  <meta charset="utf-8">
+  <title>Change Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Change Calculator</h1>
+    <p class="subtitle">Enter the sale amount and the amount received to calculate the change due.</p>
 
-    <!-- Don't forget to add your <script> tag here -->
+    <label for="amount-due">Amount Due</label>
+    <input id="amount-due" type="text">
 
-  </body>
+    <label for="amount-received">Amount Received</label>
+    <input id="amount-received" type="text">
+
+    <button id="calculate-change">Calculate Change</button>
+
+    <!-- hidden test output section -->
+    <div class="hidden-output">
+      <p id="dollars-output">0</p>
+      <p id="quarters-output">0</p>
+      <p id="dimes-output">0</p>
+      <p id="nickels-output">0</p>
+      <p id="pennies-output">0</p>
+    </div>
+
+    <div class="bonus-results">
+      <h2>Bill Breakdown</h2>
+
+      <div class="money-row">
+        <span>💵 $20 Bills</span>
+        <p id="twenties-output">0</p>
+      </div>
+
+      <div class="money-row">
+        <span>💵 $10 Bills</span>
+        <p id="tens-output">0</p>
+      </div>
+
+      <div class="money-row">
+        <span>💵 $5 Bills</span>
+        <p id="fives-output">0</p>
+      </div>
+
+      <div class="money-row">
+        <span>💵 $2 Bills</span>
+        <p id="twos-output">0</p>
+      </div>
+
+      <div class="money-row">
+        <span>💵 $1 Bills</span>
+        <p id="ones-output">0</p>
+      </div>
+
+      <h2>Coin Breakdown</h2>
+
+      <div class="money-row">
+        <span>🪙 Quarters</span>
+        <p id="bonus-quarters-output">0</p>
+      </div>
+
+      <div class="money-row">
+        <span>🪙 Dimes</span>
+        <p id="bonus-dimes-output">0</p>
+      </div>
+
+      <div class="money-row">
+        <span>🪙 Nickels</span>
+        <p id="bonus-nickels-output">0</p>
+      </div>
+
+      <div class="money-row">
+        <span>🪙 Pennies</span>
+        <p id="bonus-pennies-output">0</p>
+      </div>
+
+      <p id="total-change-due">Total Change Due: $0.00</p>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
 </html>

@@ -4,10 +4,10 @@
     "scripts": {
         "start": "npx node-static . -p 8888",
         "test": "npx playwright test",
-        "postinstall": "npx playwright install"
+        "postinstall": "npx playwright install chromium"
     },
     "devDependencies": {
-        "@playwright/test": "^1.52.0",
+        "@playwright/test": "^1.59.1",
         "node-static": "^0.7.11"
     }
 }
